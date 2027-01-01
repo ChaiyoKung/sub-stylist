@@ -9,7 +9,8 @@
     "build:watch": "vite build --watch",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "format": "prettier --write ./src"
+    "format": "prettier --write ./src",
+    "release": "release-it"
   },
   "dependencies": {
     "@mantine/core": "^7.2.0",
@@ -20,6 +21,7 @@
     "zod": "^4.6.6"
   },
   "devDependencies": {
+    "@release-it/bumper": "^8.0.1",
     "@types/chrome": "^0.0.256",
     "@types/react": "^18.2.15",
     "@types/react-dom": "^18.2.7",
@@ -33,6 +35,7 @@
     "postcss-preset-mantine": "^1.9.1",
     "postcss-simple-vars": "^7.0.1",
     "prettier": "^3.0.3",
+    "release-it": "^21.3.0",
     "typescript": "^5.9.3",
     "vite": "^6.4.6"
   }
