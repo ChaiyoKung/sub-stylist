@@ -1,0 +1,19 @@
+{
+  "$schema": "https://unpkg.com/release-it@20/schema/release-it.json",
+  "git": {
+    "commitMessage": "chore: release v${version}",
+    "tagName": "v${version}",
+    "commit": true,
+    "tag": true,
+    "push": true,
+    "requireCleanWorkingDir": true
+  },
+  "plugins": {
+    "@release-it/bumper": {
+      "out": {
+        "file": "public/manifest.json",
+        "type": "application/json"
+      }
+    }
+  }
+}
